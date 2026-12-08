@@ -185,7 +185,19 @@ OOP/
 │   ├── correlation.py    # Correlation
 │   ├── summary.py        # Summary
 │   └── utils.py          # helper functions
-├── tests/                # unit tests
+├── tests/                # unit tests for each classes
+│   ├── __init__.py
+│   ├── test_base_stat.py
+│   ├── test_correlation.py
+│   ├── test_dataset.py
+│   ├── test_doctests.py
+│   ├── test_mean.py
+│   ├── test_median.py
+│   ├── test_mode.py
+│   ├── test_std_dev.py
+│   ├── test_summary.py
+│   ├── test_utils.py
+│   └── test_variance.py
 ├── .gitignore
 ├── demo.ipynb
 ├── README.md
