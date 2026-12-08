@@ -127,11 +127,11 @@ Group 1, BSDS-2A. Instructor: Jhun Brian Andam.
 
 | Name | Role |
 |---|---|
-| Badilla | *(role)* |
-| Cala-or | *(role)* |
-| Ganzon | *(role)* |
-| Oclarit | *(role)* |
-| Tapia | *(role)* |
+| Cala-or | Leader |
+| Badilla | Member |
+| Ganzon | Member |
+| Oclarit | Member |
+| Tapia | Member |
 
 ## License
 
