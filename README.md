@@ -186,7 +186,7 @@ OOP/
 │   ├── summary.py        # Summary
 │   └── utils.py          # helper functions
 ├── tests/                # unit tests
-├── docs/UML.md           # class diagram
+├── .gitignore
 ├── demo.ipynb
 ├── README.md
 ├── setup.py
