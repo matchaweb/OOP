@@ -186,7 +186,6 @@ OOP/
 │   ├── summary.py        # Summary
 │   └── utils.py          # helper functions
 ├── tests/                # unit tests for each classes
-│   ├── __init__.py
 │   ├── test_base_stat.py
 │   ├── test_correlation.py
 │   ├── test_dataset.py
