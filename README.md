@@ -174,7 +174,6 @@ See [`demo.ipynb`](demo.ipynb) for a full walkthrough.
 |  **Composition**    | `Summary` contains a `Dataset` and a list of statistics; `StdDev` contains a `Variance`                                            |
 |  **Dunder methods** | `__len__`, `__repr__`, `__eq__`, `__iter__`, `__getitem__` (Dataset), `__repr__`, `__lt__` (BaseStat), `__len__`, `__repr__`, `__str__` (Summary)                                                                                                                                      |
 
-The full class diagram is in [`docs/UML.md`](docs/UML.md).
 
 ## Project Structure
 
