@@ -22,6 +22,85 @@ We built and tested the library's classes first, and showed them working in our 
 
 StatEase is easy to pick up. Once you know how to use one statistic, you already know how to use the rest. You don't need to install any other packages, and because every formula is written from scratch, you can open the code and see exactly how each result is calculated. The project also uses the main OOP ideas from our course (encapsulation, inheritance, polymorphism, abstraction, and composition), so it works both as a tool for doing statistics and as an example of how a Python library is put together.
 
+# StatEase: UML Class Diagram
+
+GitHub draws this diagram automatically. You can also paste the code into
+https://mermaid.live and export it as an image.
+
+```mermaid
+classDiagram
+    class Dataset {
+        -list __values
+        -str __name
+        +values() list
+        +name() str
+        +add(value)
+        +__len__() int
+        +__repr__() str
+        +__eq__(other) bool
+        +__iter__()
+        +__getitem__(index)
+    }
+
+    class BaseStat {
+        <<abstract>>
+        #Dataset _dataset
+        +dataset() Dataset
+        +name() str
+        +compute()*
+        +__repr__() str
+        +__lt__(other) bool
+    }
+
+    class Mean {
+        +compute() float
+    }
+    class Median {
+        +compute() float
+    }
+    class Mode {
+        +compute() list
+    }
+    class Variance {
+        -bool _sample
+        +is_sample() bool
+        +compute() float
+    }
+    class StdDev {
+        -Variance _variance
+        +is_sample() bool
+        +compute() float
+    }
+    class Correlation {
+        #Dataset _other
+        +other() Dataset
+        +compute() float
+    }
+
+    class Summary {
+        -Dataset _dataset
+        -list _stats
+        +dataset() Dataset
+        +stats() list
+        +add_stat(stat)
+        +run() dict
+        +__len__() int
+        +__repr__() str
+        +__str__() str
+    }
+
+    BaseStat <|-- Mean
+    BaseStat <|-- Median
+    BaseStat <|-- Mode
+    BaseStat <|-- Variance
+    BaseStat <|-- StdDev
+    BaseStat <|-- Correlation
+    BaseStat --> Dataset : uses
+    StdDev *-- Variance : contains
+    Summary *-- Dataset : contains
+    Summary o-- BaseStat : holds many
+```
+
 ## Installation
 
 ```bash
