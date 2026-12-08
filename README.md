@@ -8,6 +8,13 @@ StatEase is an object-oriented statistics library for Python made by **Group 1 (
 
 We built and tested the library's classes first, and showed them working in our demo notebook. After that, we wrote the documentation and added the files needed to package the project, including `setup.py`, `requirements.txt`, and an MIT License.
 
+## Requirements
+
+Before installing StatEase, make sure you have:
+Python 3.8 or higher
+pip (Python package installer)
+No additional external dependencies required
+
 ## Key Features
 
 - **Mean, Median, and Mode** to find the center of your data
