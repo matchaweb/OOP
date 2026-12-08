@@ -204,6 +204,8 @@ OOP/
 │   ├── test_summary.py
 │   ├── test_utils.py
 │   └── test_variance.py
+├── docs/                 # project documentation
+│   └── StatEase_Narrative_Report_Phase_1-2.pdf
 ├── .gitignore
 ├── demo.ipynb
 ├── README.md
