@@ -64,5 +64,3 @@ class Correlation(BaseStat):
             raise ValueError("Correlation is undefined for constant data.")
 
         return numerator / math.sqrt(denominator_x * denominator_y)
-
-        return numerator / denominator
