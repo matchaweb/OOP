@@ -209,11 +209,11 @@ OOP/
 │   ├── StatEase_Narrative_Report_Phase_4.pdf
 │   └── StatEase_Narrative_Report_Phase_5.pdf
 ├── .gitignore
-├── demo.ipynb
-├── README.md
-├── setup.py
 ├── LICENSE
-└── requirements.txt
+├── README.md
+├── demo.ipynb
+├── requirements.txt
+└── setup.py
 ```
 
 ## Running the Tests
