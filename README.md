@@ -203,8 +203,11 @@ OOP/
 │   ├── test_summary.py
 │   ├── test_utils.py
 │   └── test_variance.py
-├── docs/                 # project documentation
-│   └── StatEase_Narrative_Report_Phase_1-2.pdf
+├── z -docs/                 # project documentation
+│   ├── StatEase_Narrative_Report_Phase_1-2.pdf
+│   ├── StatEase_Narrative_Report_Phase_3.pdf
+│   ├── StatEase_Narrative_Report_Phase_4.pdf
+│   └── StatEase_Narrative_Report_Phase_5.pdf
 ├── .gitignore
 ├── demo.ipynb
 ├── README.md
