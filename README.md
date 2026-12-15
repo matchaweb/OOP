@@ -1,7 +1,7 @@
-StatEase
+Statease 
 
 StatEase is a small Python library that takes the pain out of basic statistics. Our group (Group 1, BSDS-2A) built it as the final project for our Object-Oriented Programming course.
-Using it is simple. First, put your numbers into a Dataset. Then hand that dataset to a class like Mean, Median, or StdDev and call .compute(). Every statistic works the same way, so once you've figured out one, the rest come easily.
+Using it is simple. First, put your numbers into a Dataset. Then hand that dataset to a class like Mean, Median, or S .compute(). Every statistic works the same way, so once you've figured out one, the rest come easily.
 We made it because calculating statistics by hand takes time and mistakes are easy to make, while big libraries can feel like too much when you're just starting out. StatEase keeps things light and clear, which makes it a good fit for students, new programmers, and anyone who wants straightforward statistics in Python.
 We started by writing and testing the classes, then showed them off in a demo notebook. After that, we wrote the documentation and added the packaging files (setup.py, requirements.txt, and an MIT License).
 
