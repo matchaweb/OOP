@@ -1,33 +1,27 @@
-# StatEase
+StatEase
 
-> A beginner-friendly Python library that makes basic statistics easy to calculate and easy to understand.
+StatEase is a small Python library that takes the pain out of basic statistics. Our group (Group 1, BSDS-2A) built it as the final project for our Object-Oriented Programming course.
+Using it is simple. First, put your numbers into a Dataset. Then hand that dataset to a class like Mean, Median, or StdDev and call .compute(). Every statistic works the same way, so once you've figured out one, the rest come easily.
+We made it because calculating statistics by hand takes time and mistakes are easy to make, while big libraries can feel like too much when you're just starting out. StatEase keeps things light and clear, which makes it a good fit for students, new programmers, and anyone who wants straightforward statistics in Python.
+We started by writing and testing the classes, then showed them off in a demo notebook. After that, we wrote the documentation and added the packaging files (setup.py, requirements.txt, and an MIT License).
 
-## About
 
-StatEase is an object-oriented statistics library for Python made by **Group 1 (BSDS-2A)** as our final project for the Object-Oriented Programming course. You store your numbers in a `Dataset`, and then use a class like `Mean`, `Median`, or `StdDev` to get the result. Every statistic works the same way: you give it the dataset and call `.compute()`. Writing statistics formulas by hand again and again takes time and is easy to get wrong, and bigger libraries can be confusing when you're still learning. StatEase keeps things simple, so it's a good fit for students, beginner programmers, and anyone who wants a clear way to do statistics in Python.
+What it can do
 
-We built and tested the library's classes first, and showed them working in our demo notebook. After that, we wrote the documentation and added the files needed to package the project, including `setup.py`, `requirements.txt`, and an MIT License.
+Mean, Median, and Mode: find the center of your data.
+Variance and Standard Deviation: measure how spread out your data is, in both population and sample versions.
+Correlation: calculate Pearson's r to see how two datasets relate.
+Summary: run several statistics on one dataset and get a neat report. You can add extras like Correlation.
+Input checking: text, empty datasets, and NaN values are caught right away with a clear error message.
+Protected data: a Dataset keeps its values private, so they can't be changed by accident.
+No dependencies: every calculation is plain Python.
 
-## Requirements
+Why use StatEase?
 
-Before installing StatEase, make sure you have:
-Python 3.8 or higher
-pip (Python package installer)
-No additional external dependencies required
-
-## Key Features
-
-- **Mean, Median, and Mode** to find the center of your data
-- **Variance and Standard Deviation**, with both population and sample versions
-- **Correlation**, which gets Pearson's *r* to show how two datasets are related
-- **Summary**, which runs several statistics on one dataset at once and prints them as a report (you can also add more, like Correlation)
-- **Input checking**, which catches text, empty datasets, and NaN values right away and gives a clear error message
-- **Protected data**, since a `Dataset` keeps its values private so they can't be changed by accident
-- **No dependencies**, because every calculation is written in plain Python (Python 3.8 or later)
-
-## Why use StatEase?
-
-StatEase is easy to pick up. Once you know how to use one statistic, you already know how to use the rest. You don't need to install any other packages, and because every formula is written from scratch, you can open the code and see exactly how each result is calculated. The project also uses the main OOP ideas from our course (encapsulation, inheritance, polymorphism, abstraction, and composition), so it works both as a tool for doing statistics and as an example of how a Python library is put together.
+Easy to pick up: every statistic follows the same pattern, so learning one means you know them all.
+Nothing extra to install: no additional packages needed.
+Great for learning: every formula is written from scratch, so you can open the code and see exactly how each answer is calculated.
+A solid OOP example: it puts our course's big ideas into practice (encapsulation, inheritance, polymorphism, abstraction, and composition), so it's both a handy statistics tool and a real example of how a Python library is built.
 
 # StatEase: UML Class Diagram
 
