@@ -25,7 +25,7 @@ setup(
     long_description=(here / "README.md").read_text(encoding="utf-8"),
     long_description_content_type="text/markdown",
     author="Group 1 - BSDS-2A (Badilla, Cala-or, Ganzon, Oclarit, Tapia)",
-    author_email="calaor.gillianmarrielle123@gmail.com",   # TODO: replace with a real email
+    author_email="calaor.gillianmarrielle123@gmail.com",   
     url="https://github.com/matchaweb/OOP",
     project_urls={"Source": "https://github.com/matchaweb/OOP"},
     license="MIT",
