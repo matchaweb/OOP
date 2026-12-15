@@ -237,3 +237,5 @@ Released under the [MIT License](LICENSE).
 ## Package Installation (PyPI):
 
 https://pypi.org/project/statease-2a/
+
+[pip install statease-2a]
