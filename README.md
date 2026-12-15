@@ -233,6 +233,7 @@ Group 1, BSDS-2A. Instructor: Jhun Brian Andam.
 
 Released under the [MIT License](LICENSE).
 
-Package Installation (PyPI):
+
+## Package Installation (PyPI):
 
 https://pypi.org/project/statease-2a/
